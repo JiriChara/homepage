@@ -60,25 +60,18 @@ export default function CvIntro() {
         <div className="md:w-2/3 mt-4">
           <em className="text-gray-500">
             <small>
-              Web development is my passion! My professional journey with the web began in early
-              2011 and continues to this day. I love learning new things and constantly improving
-              myself — both professionally and personally. My lifelong goal is to
-              {' '}
-              <a
-                className="underline hover:brightness-125 hover:decoration-sky-400"
-                href="https://twitter.com/hashtag/BeatYesterday"
-              >
-                <strong>#BeatYesterday</strong>
-              </a>
-              .
+              Senior frontend engineer and frontend architect with over 15 years of experience
+              building web applications in TypeScript, React, and Vue — from early-stage
+              startups to large enterprise organisations. I specialise in frontend
+              architecture, micro-frontends, and design systems that help teams ship
+              consistent, maintainable, and scalable products.
               <br />
-              These days, I specialize in frontend architecture, design systems, and building
-              high-performing single-page and progressive web applications using TypeScript,
-              React, and Vue. I also work with AI-assisted development and will attend a
-              frontend architect with AI training in Munich. I enjoy contributing to open-source
-              software and extending the JavaScript ecosystem with useful libraries and tools.
-              I stay up to date with the latest trends and technologies — but I don’t follow the
-              mainstream blindly!
+              I&apos;m the author of Vue open-source libraries with more than 800 GitHub
+              stars. Currently I focus on AI-assisted and agentic development workflows,
+              backed by an upcoming frontend architect with AI training in Munich. Based in
+              Munich, I&apos;m open to a new role in Germany or freelance work. Web
+              development is my passion — I stay up to date with new technologies, but I
+              don’t follow the mainstream blindly!
             </small>
           </em>
         </div>

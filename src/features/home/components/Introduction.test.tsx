@@ -10,5 +10,7 @@ describe('Introduction', () => {
     expect(screen.getByText(/Welcome, visitor!/)).toBeInTheDocument();
     expect(screen.getByText(/over 15 years of/)).toBeInTheDocument();
     expect(screen.getByText(/open to a new role in Germany/)).toBeInTheDocument();
+    expect(screen.getByText(/design systems and/)).toBeInTheDocument();
+    expect(screen.getByText(/800 GitHub stars/)).toBeInTheDocument();
   });
 });
