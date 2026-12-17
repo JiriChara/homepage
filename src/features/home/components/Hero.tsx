@@ -8,11 +8,11 @@ export default function Hero() {
       <div className="md:w-1/2">
         <h1 className="text-3xl text-black">
           <span className="whitespace-pre-line">
-            Senior Software Engineer
+            Senior Frontend Engineer
             { ' ' }
             { amp }
             { '\n' }
-            JavaScript Enthusiast
+            Frontend Architect
             { ' ' }
             { amp }
             { '\n' }

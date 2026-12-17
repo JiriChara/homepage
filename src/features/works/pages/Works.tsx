@@ -18,7 +18,7 @@ export default function Works() {
       <section className="container mx-auto">
         <h2 className="text-2xl mb-4 font-bold" id="hpe">
           <a className="hover:brightness-125" href="#hpe">
-            Hewlett Packard Enterprise (from 2021 until now)
+            Hewlett Packard Enterprise (from 2021 until 2025)
           </a>
         </h2>
 
@@ -37,7 +37,7 @@ export default function Works() {
               {' '}
               <HpeLink />
               {' '}
-              I work as a Senior Software Engineer on a new generation UI for
+              I worked as a Senior Software Engineer on a new generation UI for
               {' '}
               <a
                 className="underline hover:brightness-125 hover:decoration-sky-400"

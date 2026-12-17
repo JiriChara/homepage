@@ -9,7 +9,7 @@ export default function CvEmploymentHistory() {
         period="Senior Software Engineer – Munich, Germany – June 1st, 2021 to November 30th 2025"
       >
         <p>
-          As a Senior Software Engineer at Hewlett Packard Enterprise, I work on
+          As a Senior Software Engineer at Hewlett Packard Enterprise, I worked on
           the next-generation UI for HPE Ezmeral Data Fabric. It is the
           industry’s first edge-to-cloud solution that natively ingests and
           stores diverse data types, enables in-place processing, and simplifies
@@ -19,7 +19,7 @@ export default function CvEmploymentHistory() {
 
         <p className="mt-2">
           The UI is built using TypeScript, React, Redux, and HPE&apos;s Grommet
-          design system. I am responsible for developing a new UI wizard that
+          design system. I was responsible for developing a new UI wizard that
           allows users to install HPE Ezmeral Data Fabric software on existing
           clusters.
         </p>

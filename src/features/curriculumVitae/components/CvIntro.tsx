@@ -37,6 +37,23 @@ export default function CvIntro() {
         </dl>
       </section>
 
+      <section className="container mx-auto flex flex-col md:flex-row gap-2 mt-4">
+        <a
+          className="border-2 border-sky-400 rounded px-3 py-1 text-center hover:brightness-125"
+          href="/cv/jiri-chara-cv-en.pdf"
+          download
+        >
+          Download CV (English)
+        </a>
+        <a
+          className="border-2 border-sky-400 rounded px-3 py-1 text-center hover:brightness-125"
+          href="/cv/jiri-chara-lebenslauf-de.pdf"
+          download
+        >
+          Lebenslauf herunterladen (Deutsch)
+        </a>
+      </section>
+
       <section className="container mx-auto flex flex-col md:flex-row">
         <div className="md:w-2/3 mt-4">
           <em className="text-gray-500">
@@ -53,8 +70,10 @@ export default function CvIntro() {
               </a>
               .
               <br />
-              These days, I specialize in building high-performing single-page and progressive web
-              applications using JavaScript and TypeScript. I enjoy contributing to open-source
+              These days, I specialize in frontend architecture, design systems, and building
+              high-performing single-page and progressive web applications using TypeScript,
+              React, and Vue. I also work with AI-assisted development and will attend a
+              frontend architect with AI training in Munich. I enjoy contributing to open-source
               software and extending the JavaScript ecosystem with useful libraries and tools.
               I stay up to date with the latest trends and technologies — but I don’t follow the
               mainstream blindly!
