@@ -6,7 +6,7 @@ export default function Hero() {
   return (
     <section className="container mx-auto flex flex-col-reverse md:flex-row md:justify-between items-center">
       <div className="md:w-1/2">
-        <h1 className="text-3xl text-black">
+        <h1 className="text-2xl xl:text-3xl text-black">
           <span className="whitespace-pre-line">
             Senior Frontend Engineer
             { ' ' }

@@ -37,7 +37,8 @@ export default function CvIntro() {
         </dl>
       </section>
 
-      <section className="container mx-auto flex flex-col md:flex-row gap-2 mt-4">
+      <section className="container mx-auto">
+        <div className="flex flex-col md:flex-row flex-wrap gap-2 mt-4 md:w-2/3">
         <a
           className="border-2 border-sky-400 rounded px-3 py-1 text-center hover:brightness-125"
           href="/cv/jiri-chara-cv-en.pdf"
@@ -52,6 +53,7 @@ export default function CvIntro() {
         >
           Lebenslauf herunterladen (Deutsch)
         </a>
+        </div>
       </section>
 
       <section className="container mx-auto flex flex-col md:flex-row">
