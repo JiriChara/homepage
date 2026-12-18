@@ -1,8 +1,11 @@
 @import "@fontsource/ruda";
+@import "tailwindcss";
 
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@theme {
+  --font-sans: "Ruda", ui-sans-serif, system-ui, sans-serif;
+  --color-red-400: #f2949c;
+  --color-red-500: #d95560;
+}
 
 html {
   font-size: 25px;

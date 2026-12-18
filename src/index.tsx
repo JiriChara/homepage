@@ -3,7 +3,6 @@ import ReactDOM from 'react-dom/client';
 import { BrowserRouter } from 'react-router-dom';
 
 import App from './App';
-import reportWebVitals from './reportWebVitals';
 
 import './index.css';
 
@@ -26,9 +25,7 @@ if ('serviceWorker' in navigator) {
       registration.unregister();
     })
     .catch((error) => {
-      /* eslint-disable-next-line no-console */
       console.error(error.message);
     });
 }
 
-reportWebVitals();

@@ -28,36 +28,50 @@ export default function CvIntro() {
               {' '}
               <a
                 className="underline hover:brightness-125 hover:decoration-sky-400"
-                href="mailto:jiri@chara.vip"
+                href="mailto:jiri.chara@pm.me"
               >
-                jiri@chara.vip
+                jiri.chara@pm.me
               </a>
             </small>
           </dd>
         </dl>
       </section>
 
+      <section className="container mx-auto">
+        <div className="flex flex-col md:flex-row flex-wrap gap-2 mt-4 md:w-2/3">
+        <a
+          className="border-2 border-sky-400 rounded px-3 py-1 text-center hover:brightness-125"
+          href="/cv/jiri-chara-cv-en.pdf"
+          download
+        >
+          Download CV (English)
+        </a>
+        <a
+          className="border-2 border-sky-400 rounded px-3 py-1 text-center hover:brightness-125"
+          href="/cv/jiri-chara-lebenslauf-de.pdf"
+          download
+        >
+          Lebenslauf herunterladen (Deutsch)
+        </a>
+        </div>
+      </section>
+
       <section className="container mx-auto flex flex-col md:flex-row">
         <div className="md:w-2/3 mt-4">
           <em className="text-gray-500">
             <small>
-              Web development is my passion! My professional journey with the web began in early
-              2011 and continues to this day. I love learning new things and constantly improving
-              myself — both professionally and personally. My lifelong goal is to
-              {' '}
-              <a
-                className="underline hover:brightness-125 hover:decoration-sky-400"
-                href="https://twitter.com/hashtag/BeatYesterday"
-              >
-                <strong>#BeatYesterday</strong>
-              </a>
-              .
+              Senior frontend engineer and frontend architect with over 15 years of experience
+              building web applications in TypeScript, React, and Vue — from early-stage
+              startups to large enterprise organisations. I specialise in frontend
+              architecture, micro-frontends, and design systems that help teams ship
+              consistent, maintainable, and scalable products.
               <br />
-              These days, I specialize in building high-performing single-page and progressive web
-              applications using JavaScript and TypeScript. I enjoy contributing to open-source
-              software and extending the JavaScript ecosystem with useful libraries and tools.
-              I stay up to date with the latest trends and technologies — but I don’t follow the
-              mainstream blindly!
+              I&apos;m the author of Vue open-source libraries with more than 800 GitHub
+              stars. Currently I focus on AI-assisted and agentic development workflows,
+              backed by an upcoming frontend architect with AI training in Munich. Based in
+              Munich, I&apos;m open to a new role in Germany or freelance work. Web
+              development is my passion — I stay up to date with new technologies, but I
+              don’t follow the mainstream blindly!
             </small>
           </em>
         </div>
