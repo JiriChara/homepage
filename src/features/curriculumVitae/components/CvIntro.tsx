@@ -28,9 +28,9 @@ export default function CvIntro() {
               {' '}
               <a
                 className="underline hover:brightness-125 hover:decoration-sky-400"
-                href="mailto:jiri@chara.vip"
+                href="mailto:jiri.chara@pm.me"
               >
-                jiri@chara.vip
+                jiri.chara@pm.me
               </a>
             </small>
           </dd>
